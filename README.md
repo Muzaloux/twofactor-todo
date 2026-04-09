@@ -1,1 +1,2 @@
-A collaborative student project for secure login, registration, and two-factor authentication using Flask, SQLite, and Git/GitHub workflow.
+# twofactor-todo
+Secure authrntication system with 2FA using Flask
